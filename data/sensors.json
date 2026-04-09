@@ -1,0 +1,37 @@
+[
+  {
+    "sensor_id": "S-N1",
+    "zone": "Parcela Norte",
+    "crop_type": "Tomate",
+    "min_threshold": 35.0,
+    "max_threshold": 78.0
+  },
+  {
+    "sensor_id": "S-N2",
+    "zone": "Parcela Norte",
+    "crop_type": "Tomate",
+    "min_threshold": 34.0,
+    "max_threshold": 76.0
+  },
+  {
+    "sensor_id": "S-C1",
+    "zone": "Parcela Central",
+    "crop_type": "Maíz",
+    "min_threshold": 30.0,
+    "max_threshold": 72.0
+  },
+  {
+    "sensor_id": "S-S1",
+    "zone": "Parcela Sur",
+    "crop_type": "Lechuga",
+    "min_threshold": 38.0,
+    "max_threshold": 80.0
+  },
+  {
+    "sensor_id": "S-E1",
+    "zone": "Invernadero Este",
+    "crop_type": "Fresa",
+    "min_threshold": 42.0,
+    "max_threshold": 83.0
+  }
+]
